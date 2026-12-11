@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ru" data-base="/gojobs">
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="/gojobs/assets/style.css">
+<link rel="icon" href="/gojobs/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Go Jobs" href="/gojobs/feed.xml">
+
+
+<title>Senior Software Engineer, Kong Identity — kong | Go Jobs</title>
+<meta name="description" content="Senior Software Engineer, Kong Identity · kong · от 175 000 AUD/год · Удалёнка. Help the world move AI. At Kong, we&#39;re building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We&#39;re looking for people who think…">
+<link rel="canonical" href="https://beknur1003.github.io/gojobs/jobs/senior-software-engineer-kong-identity-a92ab0/">
+<meta property="og:title" content="Senior Software Engineer, Kong Identity — kong">
+<meta property="og:description" content="Senior Software Engineer, Kong Identity · kong · от 175 000 AUD/год · Удалёнка. Help the world move AI. At Kong, we&#39;re building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We&#39;re looking for people who think…">
+<meta property="og:url" content="https://beknur1003.github.io/gojobs/jobs/senior-software-engineer-kong-identity-a92ab0/">
+<meta property="og:type" content="article">
+
+
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/gojobs/" aria-label="Go Jobs, на главную">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.5 12.5h5.5M10 9.5h6.5M9 15.5h5" stroke="var(--bg)" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-name">Go Jobs</span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="/gojobs/">Вакансии</a>
+      <a href="/gojobs/about/">О проекте</a>
+      <a href="/gojobs/feed.xml" class="nav-rss" title="RSS со свежими вакансиями">RSS</a>
+    </nav>
+  </div>
+</header>
+
+
+<main class="wrap job">
+  <a class="back" href="/gojobs/">← Все вакансии</a>
+
+  
+  
+
+  <header class="job-head">
+    <h1>Senior Software Engineer, Kong Identity</h1>
+    <p class="job-meta">
+      <span class="company">kong</span>
+      <span>Toronto, Canada</span>
+      <span>опубликовано <time datetime="2026-12-10T20:49:22Z" data-ts="1796935762">10 декабря 2026</time></span>
+    </p>
+    <div class="chips">
+      <span class="chip chip-go">Go — основной язык</span>
+      
+      <span class="chip chip-format">Удалёнка</span>
+      <span class="chip chip-grade">Senior</span>
+      <span class="chip">Полная занятость</span>
+      
+      
+    </div>
+  </header>
+
+  <div class="job-layout">
+    <article class="job-body">
+      
+      <div class="chips job-stack" aria-label="Стек"><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Kafka</span><span class="chip">Kubernetes</span><span class="chip">Terraform</span><span class="chip">AWS</span><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">OpenTelemetry</span><span class="chip">Microservices</span><span class="chip">CI/CD</span><span class="chip">Rust</span><span class="chip">Blockchain</span><span class="chip">AI/LLM</span></div>
+      
+      <div class="post">Help the world move AI.
+
+At Kong, we&#39;re building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently.
+
+We&#39;re looking for people who think boldly, lead with purpose, and want to make an impact. If you&#39;re ready to take on meaningful challenges, do work that matters, and help build what comes next for technology, we&#39;d love to meet you.
+
+About the Kong Identity Team:
+
+Kong Identity is the identity layer for everything that calls through Kong: APIs, event streams, LLMs, and MCP servers. We run a multi-tenant OAuth 2.0 / OIDC authorization server inside Konnect, and we own the principals, directories, credentials, and access policies that Kong Gateway, Event Gateway, Dev Portal, and AI Gateway use to decide who a caller is and what it can do. A growing share of those callers are AI agents, and a lot of our current work is about giving agents a proper identity and access model.
+
+About the role:
+
+Agents don&#39;t fit the identity models most of us grew up with. An agent acts for a user, but it should never hold that user&#39;s GitHub or Slack token. It may call a dozen third-party services in one session. It may be Claude today, Cursor tomorrow, and an in-house agent next week, and a security team still needs one place to see and revoke what each of them can reach. Kong Identity is where we solve this for our customers, and this team owns the hard parts:
+
+•
+Token Vault, a credential broker that stores users&#39; third-party credentials (GitHub, Slack, Atlassian, Snowflake, Datadog, and more) and releases them only to AI Gateway over mTLS, so agents can act on a user&#39;s behalf without ever seeing a secret. One OAuth enrollment works across every agent, and an admin can audit or revoke centrally.
+
+•
+Federated, just-in-time identity: trusting a customer&#39;s corporate IdP (such as Okta) by verifying its tokens against published keys, provisioning principals on first use, and supporting emerging standards like ID-JAG token exchange, Client ID Metadata Documents, and dynamic client registration for MCP clients.
+
+•
+Fine-grained authorization for AI traffic: users, agents, and groups compile into Cedar policies that decide which models an agent may call and which MCP servers and tools it may use. Policies are validated against the same engine the gateway enforces with, and they are pushed to data planes worldwide in seconds.
+
+The relevant standards (OAuth extensions for agents, MCP authorization) are still evolving, so the team spends real time reading drafts, weighing trade-offs, and deciding what to adopt and when. This is also security-critical infrastructure on the request path for Kong&#39;s largest customers: multi-tenant isolation down to the database row, automated signing-key rotation, cache coherence across regions, and tight latency budgets.
+
+As a Senior Software Engineer, you will be a core member of the Kong Identity team, designing and building these services. This role requires deep expertise in IAM technologies, Golang, microservices architecture, and cloud-native development on AWS and Kubernetes.
+
+What you&#39;ll do:
+
+•
+Design, develop, and maintain authentication services supporting multiple methods including OAuth 2.0, OIDC, JWT bearer and private_key_jwt client authentication, API keys, and basic auth.
+
+•
+Build and extend Token Vault: provider integrations, OAuth enrollment and refresh flows, credential encryption, and the APIs AI Gateway uses to request credentials.
+
+•
+Implement delegated and federated access for agents, including token exchange, trusted IdP verification, and just-in-time principal provisioning.
+
+•
+Build and enhance authorization and permissions systems that enforce fine-grained access control across Kong products, including Cedar-based policies for models, MCP servers, and tools.
+
+•
+Develop scalable microservices in Golang that handle identity management, credential management, and policy enforcement.
+
+•
+Implement role-based access control (RBAC) and attribute-based access control (ABAC) systems for multi-tenant environments.
+
+•
+Design and build APIs that integrate authentication and authorization capabilities across Kong&#39;s product ecosystem.
+
+•
+Deploy and manage services on AWS using Kubernetes for container orchestration and high availability.
+
+•
+Collaborate with security teams to implement best practices for identity security, token management, and vulnerability mitigation.
+
+•
+Work with product managers and other engineering teams, especially AI Gateway, to deliver features that enhance developer and enterprise user experiences.
+
+•
+Write clean, maintainable, well-tested code with comprehensive unit, integration, and end-to-end tests.
+
+•
+Participate in code reviews, design discussions, and architecture planning for identity systems.
+
+•
+Optimize service performance, reliability, and security through monitoring, profiling, and continuous improvement.
+
+•
+Participate in on-call rotation to ensure high availability and security of identity services.
+
+•
+Mentor junior engineers and contribute to building a culture of security-first engineering.
+
+What you&#39;ll bring:
+
+•
+5+ years of professional software engineering experience building backend services and distributed systems.
+
+•
+Strong proficiency in Golang with proven experience building production microservices.
+
+•
+Deep expertise in authentication and authorization technologies including OAuth 2.0, OIDC, JWT, and modern IAM standards.
+
+•
+Strong experience with API development and design (REST, OpenAPI) and building API-first services.
+
+•
+Proven experience building and deploying microservices architectures in production environments.
+
+•
+Hands-on experience with AWS services (such as EKS, RDS/PostgreSQL, DynamoDB, S3, KMS, Secrets Manager, MSK) or their equivalents on other clouds.
+
+•
+Strong Kubernetes experience including deployment, scaling, and managing containerized applications.
+
+•
+Experience implementing role-based access control (RBAC) and permissions systems.
+
+•
+Deep understanding of security best practices for identity systems, including token lifecycle management, secret rotation, and secure credential storage.
+
+•
+Experience with multi-tenancy and building services that serve multiple customers with strong isolation guarantees.
+
+•
+Knowledge of distributed systems concepts and building highly available, fault-tolerant services.
+
+•
+Experience with Continuous Integration/Delivery pipelines and tools such as GitHub Actions or similar.
+
+•
+Strong computer science fundamentals including data structures, algorithms, and system design.
+
+•
+Demonstrated skills using code repositories and collaboration tools (GitHub, JIRA, Confluence, or similar).
+
+•
+Experience working with globally distributed teams.
+
+•
+Excellent problem-solving skills and ability to debug complex authentication and authorization issues.
+
+•
+Interest in how AI agents authenticate and are authorized, and willingness to work from specs and drafts that are still changing.
+
+Bonus Points:
+
+•
+Hands-on experience with agent or MCP authorization: the MCP authorization spec, OAuth token exchange (RFC 8693), JWT bearer grants, or dynamic client registration.
+
+•
+Experience with policy languages and engines (such as Cedar, OPA/Rego, Zanzibar-style systems, or similar).
+
+•
+Experience building secrets management, key management, or envelope encryption systems.
+
+•
+Experience with API Gateway technologies or building developer portals.
+
+•
+Knowledge of identity federation and Single Sign-On (SSO) implementations.
+
+•
+Experience with identity providers (Auth0, Okta, Keycloak, or similar).
+
+•
+Experience implementing OAuth 2.0 grants and token management at scale.
+
+•
+Knowledge of zero-trust security architectures and policy-based access control.
+
+•
+Experience with Redis (or similar) and caching on latency-sensitive auth paths, including cache invalidation.
+
+•
+Experience with event-driven patterns (such as Kafka, CDC, transactional outbox, or similar).
+
+•
+Background in security certifications or penetration testing methodologies.
+
+•
+Experience with observability and monitoring tools (such as Datadog, Prometheus, Grafana, OpenTelemetry, or similar).
+
+•
+Knowledge of Infrastructure as Code (IaC) tools such as Terraform, Pulumi, or similar.
+
+•
+Understanding of mTLS and certificate-based service-to-service authentication.
+
+•
+Familiarity with compliance frameworks (SOC 2, ISO 27001, GDPR) and building audit-ready systems.
+
+•
+Experience with relational and NoSQL databases (such as PostgreSQL, DynamoDB, or similar) and data modeling for multi-tenant IAM systems.
+
+•
+Contributions to open-source IAM projects, IETF/OpenID Foundation work, or active involvement in security communities.
+
+•
+Experience with languages beyond Go, such as Rust or Lua.
+
+•
+Knowledge of cryptographic principles and secure key management practices.
+
+#LI-AW1
+
+About Kong:
+
+Kong Inc., the AI Connectivity Company, is building the connectivity layer of AI. Trusted by the Fortune 500® and AI-native startups alike, Kong’s unified API and AI platform enables organizations to secure, manage, accelerate, govern, and monetize the flow of intelligence across APIs and AI traffic — on any model, any cloud. For more information, visit www.konghq.com.</div>
+      <p class="caution">Вакансия собрана автоматически из открытого источника. Перед тем как отправлять документы, проверьте компанию. Никогда не платите за трудоустройство и не устанавливайте программы по просьбе «рекрутера».</p>
+    </article>
+
+    <aside class="job-side">
+      
+      <section class="side-box">
+        <h2 class="side-title">Зарплата</h2>
+        <p class="salary-big">от 175 000 AUD/год</p>
+        <p class="muted">≈ от $9 600 в месяц, по фиксированному курсу</p>
+      </section>
+      
+
+      <section class="side-box apply">
+        <h2 class="side-title">Как откликнуться</h2>
+        
+        
+        
+        <a class="btn" href="https://jobs.ashbyhq.com/kong/7d0c4142-41fc-4bca-9d97-e4e77d1bceaf/application" target="_blank" rel="noopener">
+          <span class="btn-label">Откликнуться на сайте</span><span class="btn-value">jobs.ashbyhq.com ↗</span>
+        </a>
+        
+        
+        
+      </section>
+
+      <section class="side-box">
+        <h2 class="side-title">Источник</h2>
+        <ul class="sources">
+          
+          <li><a href="https://jobs.ashbyhq.com/kong/7d0c4142-41fc-4bca-9d97-e4e77d1bceaf" target="_blank">kong (Ashby) ↗</a><span class="muted"> · <time data-ts="1796935762">10 декабря 2026</time></span></li>
+          
+        </ul>
+      </section>
+    </aside>
+  </div>
+  
+</main>
+
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p>Бесплатно и без регистрации. Вакансии собраны из открытых источников; у каждой есть ссылка на оригинал.</p>
+    <p>
+      
+      <a href="/gojobs/about/">Источники и статус</a> ·
+      <a href="https://github.com/Beknur1003/gojobs">Код на GitHub</a> ·
+      <a href="https://github.com/Beknur1003/gojobs/issues/new?title=Добавить+источник">Предложить канал</a>
+    </p>
+  </div>
+</footer>
+
+<script src="/gojobs/assets/app.js" defer></script>
+</body>
+</html>

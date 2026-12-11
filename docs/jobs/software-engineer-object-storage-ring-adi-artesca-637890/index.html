@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ru" data-base="/gojobs">
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="/gojobs/assets/style.css">
+<link rel="icon" href="/gojobs/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Go Jobs" href="/gojobs/feed.xml">
+
+
+<title>Software Engineer, Object storage (RING, ADI, ARTESCA) — Scality | Go Jobs</title>
+<meta name="description" content="Software Engineer, Object storage (RING, ADI, ARTESCA) · Scality. About Scality Scality builds data infrastructure software for enterprise AI, cyber resilience, and sovereign control at multi-petabyte to exabyte scale. Its AI Data Infrastructure platform reduces operational burden through AI-powered…">
+<link rel="canonical" href="https://beknur1003.github.io/gojobs/jobs/software-engineer-object-storage-ring-adi-artesca-637890/">
+<meta property="og:title" content="Software Engineer, Object storage (RING, ADI, ARTESCA) — Scality">
+<meta property="og:description" content="Software Engineer, Object storage (RING, ADI, ARTESCA) · Scality. About Scality Scality builds data infrastructure software for enterprise AI, cyber resilience, and sovereign control at multi-petabyte to exabyte scale. Its AI Data Infrastructure platform reduces operational burden through AI-powered…">
+<meta property="og:url" content="https://beknur1003.github.io/gojobs/jobs/software-engineer-object-storage-ring-adi-artesca-637890/">
+<meta property="og:type" content="article">
+
+
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/gojobs/" aria-label="Go Jobs, на главную">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.5 12.5h5.5M10 9.5h6.5M9 15.5h5" stroke="var(--bg)" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-name">Go Jobs</span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="/gojobs/">Вакансии</a>
+      <a href="/gojobs/about/">О проекте</a>
+      <a href="/gojobs/feed.xml" class="nav-rss" title="RSS со свежими вакансиями">RSS</a>
+    </nav>
+  </div>
+</header>
+
+
+<main class="wrap job">
+  <a class="back" href="/gojobs/">← Все вакансии</a>
+
+  
+  
+
+  <header class="job-head">
+    <h1>Software Engineer, Object storage (RING, ADI, ARTESCA)</h1>
+    <p class="job-meta">
+      <span class="company">Scality</span>
+      <span>Paris, France</span>
+      <span>опубликовано <time datetime="2026-12-11T03:06:58Z" data-ts="1796958418">11 декабря 2026</time></span>
+    </p>
+    <div class="chips">
+      
+      
+      
+      
+      <span class="chip">Полная занятость</span>
+      
+      
+    </div>
+  </header>
+
+  <div class="job-layout">
+    <article class="job-body">
+      
+      <div class="chips job-stack" aria-label="Стек"><span class="chip">MongoDB</span><span class="chip">Redis</span><span class="chip">Kafka</span><span class="chip">Kubernetes</span><span class="chip">AWS</span><span class="chip">Linux</span><span class="chip">Rust</span><span class="chip">TypeScript</span><span class="chip">Node.js</span><span class="chip">AI/LLM</span><span class="chip">FinTech</span></div>
+      
+      <div class="post">About Scality
+
+Scality builds data infrastructure software for enterprise AI, cyber resilience, and sovereign control at multi-petabyte to exabyte scale. Its AI Data Infrastructure platform reduces operational burden through AI-powered autonomous operations while aligning the right storage media, performance, and protection to each workload through human-approved lifecycle policies.
+
+Built on CORE5 cyber resilience and open-code principles, Scality software delivers extreme performance, operational simplicity, and sustainable economics.
+
+The world&#39;s most demanding enterprises and government organizations depend on Scality to power AI initiatives, defend critical data, and build infrastructure that lasts for decades. Recognized as a leader by Gartner, Scality is where AI remembers, learns, and thinks.
+
+Follow us on LinkedIn. Visit www.scality.com and our blog.
+
+What you&#39;ll work on
+
+Scality RING holds hundreds of billions of objects for banks, telcos, hospitals and national archives. Some of these clusters have run for ten years and grown to several petabytes. Their operators expect them to keep serving data when a disk dies, a rack loses power or an upgrade goes wrong in the middle of the night.
+
+Since May 2026, RING is also the engine of ADI, our platform for AI data. It feeds GPUs over S3 on RDMA, keeps the KV cache of the models customers run on their own servers, and comes with AI agents that customers drive through MCP.
+
+• The S3 stack that ships in RING and ADI: the S3 API server in Node.js, identity and access management in Rust, the distributed key-value database we built in-house for bucket and object metadata (Raft replication on top of LevelDB or RocksDB), and replication and lifecycle workers built on Kafka.
+
+• ARTESCA object storage, where the same services run on Kubernetes under Go operators and keep their metadata in MongoDB.
+
+• The tooling that lets AI agents work on our systems without breaking them: test benches an agent can drive, checks that catch a bad change before a customer does, skills and MCP servers the whole team uses.
+
+• Escalations, now and then. You&#39;ll get logs from a cluster on the other side of the world and figure out why listing a bucket takes 40 seconds.
+
+How we work with AI
+
+You use Claude Code every day. It writes code fast, but it only knows what you give it, and without the context around a change it heads the wrong way. So you start with a spec, you give it that context, and you notice when it drifts. You understand every line you merge, because a bad change in our metadata database can lose customer data. You review a colleague&#39;s AI-written PR as carefully as a hand-written one. When the team repeats the same manual task for the third time, you turn it into a tool.
+
+That&#39;s how we work today. Models and agents change every few months, and the way we work will change with them.
+
+What we&#39;re looking for
+
+Communication comes first. AI now helps with most of the job: reading unfamiliar code, comparing design options, digging through logs, writing the change. So more of your time goes to deciding and explaining. You say clearly what you want and why, to the model and to the people around you, whether it&#39;s a spec, a PR or a meeting where the team has to pick a direction. Most of this happens in English. You take feedback well. You go after problems nobody on the team has solved yet, and you weigh what customers and the business need against what the code needs. You take ownership without waiting to be asked: you follow what you ship to production, and when it breaks you&#39;re the first one who wants to know why.
+
+On the technical side:
+
+• A few years building backend or systems software that runs in production.
+
+• You read code well and can tell good code from code that only looks right. Ours is mostly Node.js, TypeScript, Go and Rust.
+
+• You know how distributed systems fail: split brain, a retry that writes twice, a slow node that looks dead.
+
+• You know S3, or you&#39;re keen to learn it in depth. AWS behavior is our reference and we check it before we decide.
+
+• Our products run on Linux servers and on Kubernetes, and you&#39;re comfortable debugging there. Kafka, Redis, MongoDB and ZooKeeper are in our stack too, and nobody expects you to know them all on day one.
+
+• You live in the Paris area, or plan to move here.
+
+Even better if
+
+You&#39;ve shipped something real with an LLM: an agent or an eval suite people rely on.
+
+You&#39;ve debugged a storage system in production (an object store or a database).
+
+What we offer
+
+• RTT days on top of paid leave.
+
+• The laptop and OS you want.
+
+• Stock options and a yearly performance bonus.
+
+• Most of the week in the Paris office, with some days from home.
+
+• A training budget, a sports and wellness program, and donation matching.
+
+• Breakfast every week, and the annual Kick-Off with the whole company.
+
+• At Scality, we believe diversity drives innovation. We are proud to be an equal opportunity employer, welcoming applicants of all backgrounds, identities, and abilities.
+
+Find more English Speaking Jobs in France on Arbeitnow</div>
+      <p class="caution">Вакансия собрана автоматически из открытого источника. Перед тем как отправлять документы, проверьте компанию. Никогда не платите за трудоустройство и не устанавливайте программы по просьбе «рекрутера».</p>
+    </article>
+
+    <aside class="job-side">
+      
+
+      <section class="side-box apply">
+        <h2 class="side-title">Как откликнуться</h2>
+        
+        
+        
+        <a class="btn" href="https://www.arbeitnow.fr/jobs/companies/scality/software-engineer-object-storage-ring-adi-artesca-paris-france-470393" target="_blank" rel="noopener">
+          <span class="btn-label">Откликнуться на сайте</span><span class="btn-value">arbeitnow.fr ↗</span>
+        </a>
+        
+        
+        
+      </section>
+
+      <section class="side-box">
+        <h2 class="side-title">Источник</h2>
+        <ul class="sources">
+          
+          <li><a href="https://www.arbeitnow.fr/jobs/companies/scality/software-engineer-object-storage-ring-adi-artesca-paris-france-470393" target="_blank">Arbeitnow ↗</a><span class="muted"> · <time data-ts="1796958418">11 декабря 2026</time></span></li>
+          
+        </ul>
+      </section>
+    </aside>
+  </div>
+  
+</main>
+
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p>Бесплатно и без регистрации. Вакансии собраны из открытых источников; у каждой есть ссылка на оригинал.</p>
+    <p>
+      
+      <a href="/gojobs/about/">Источники и статус</a> ·
+      <a href="https://github.com/Beknur1003/gojobs">Код на GitHub</a> ·
+      <a href="https://github.com/Beknur1003/gojobs/issues/new?title=Добавить+источник">Предложить канал</a>
+    </p>
+  </div>
+</footer>
+
+<script src="/gojobs/assets/app.js" defer></script>
+</body>
+</html>
