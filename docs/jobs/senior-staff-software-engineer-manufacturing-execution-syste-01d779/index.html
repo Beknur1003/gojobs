@@ -10,11 +10,11 @@
 <link rel="alternate" type="application/rss+xml" title="Go Jobs" href="/gojobs/feed.xml">
 
 
-<title>Senior/Staff Software Engineer, Manufacturing Execution Systems — Atomic Machines | Go Jobs</title>
-<meta name="description" content="Senior/Staff Software Engineer, Manufacturing Execution Systems · Atomic Machines · $205 000 – $250 000/год. Atomic Machines is ushering in a new era of micromanufacturing with its Matter Compiler technology platform. This platform enables new classes of micromachines to be designed and built by providing manufacturing processes and a materials…">
+<title>Senior Software Engineer, FABOS Data Systems — Atomic Machines | Go Jobs</title>
+<meta name="description" content="Senior Software Engineer, FABOS Data Systems · Atomic Machines · $205 000 – $250 000/год. Atomic Machines is ushering in a new era of micromanufacturing with its Matter Compiler technology platform. This platform enables new classes of micromachines to be designed and built by providing manufacturing processes and a materials…">
 <link rel="canonical" href="https://beknur1003.github.io/gojobs/jobs/senior-staff-software-engineer-manufacturing-execution-syste-01d779/">
-<meta property="og:title" content="Senior/Staff Software Engineer, Manufacturing Execution Systems — Atomic Machines">
-<meta property="og:description" content="Senior/Staff Software Engineer, Manufacturing Execution Systems · Atomic Machines · $205 000 – $250 000/год. Atomic Machines is ushering in a new era of micromanufacturing with its Matter Compiler technology platform. This platform enables new classes of micromachines to be designed and built by providing manufacturing processes and a materials…">
+<meta property="og:title" content="Senior Software Engineer, FABOS Data Systems — Atomic Machines">
+<meta property="og:description" content="Senior Software Engineer, FABOS Data Systems · Atomic Machines · $205 000 – $250 000/год. Atomic Machines is ushering in a new era of micromanufacturing with its Matter Compiler technology platform. This platform enables new classes of micromachines to be designed and built by providing manufacturing processes and a materials…">
 <meta property="og:url" content="https://beknur1003.github.io/gojobs/jobs/senior-staff-software-engineer-manufacturing-execution-syste-01d779/">
 <meta property="og:type" content="article">
 
@@ -46,7 +46,7 @@
   
 
   <header class="job-head">
-    <h1>Senior/Staff Software Engineer, Manufacturing Execution Systems</h1>
+    <h1>Senior Software Engineer, FABOS Data Systems</h1>
     <p class="job-meta">
       <span class="company">Atomic Machines</span>
       <span>Emeryville, California or Santa Clara, California</span>
@@ -56,7 +56,7 @@
       
       
       
-      <span class="chip chip-grade">Senior</span><span class="chip chip-grade">Lead</span>
+      <span class="chip chip-grade">Senior</span>
       
       
       
@@ -66,7 +66,7 @@
   <div class="job-layout">
     <article class="job-body">
       
-      <div class="chips job-stack" aria-label="Стек"><span class="chip">Python</span><span class="chip">AI/LLM</span></div>
+      <div class="chips job-stack" aria-label="Стек"><span class="chip">PostgreSQL</span><span class="chip">Python</span><span class="chip">AI/LLM</span></div>
       
       <div class="post">Atomic Machines is ushering in a new era of micromanufacturing with its Matter Compiler™ technology platform. This platform enables new classes of micromachines to be designed and built by providing manufacturing processes and a materials library that are inaccessible to semiconductor manufacturing methods. It unlocks MEMS manufacturing not only for device classes that could never be produced by semiconductor methods, but also for entirely new categories. Furthermore, this digital platform is fully programmable in the way 3D printing is digital—but whereas 3D printing produces parts of a single material using a single process, the Matter Compiler™ technology platform is a multi-process, multi-material system: bits and raw materials go in, and complete, functional micromachines come out. The Atomic Machines team has also created an exciting first device—made possible only through the Matter Compiler™ technology platform—that we will be unveiling to the world soon.
 
@@ -74,41 +74,45 @@ Our offices are in Emeryville and Santa Clara, California.
 
 Why This Role Matters
 
-We are building the hardened execution layer for a new kind of fab. The team already has deep expertise in data engineering and algorithms. We need a hands-on software engineer with deep architectural experience and systems thinking to work directly with these experts and turn that expertise into simple, dependable software.
+FABOS is the Matter Compiler’s control plane. It maintains production state, plans and authorizes work, and reconciles physical results. Machine endpoints retain local control.
 
-The primary responsibility is managing software complexity: defining clear responsibilities and interfaces, limiting coupling, and making the system easier to understand, test, operate, and change. Fluency in data and optimization, and a willingness to work with hardware support that responsibility.
+Build the software that schedules, tracks and recovers manufacturing data pipelines. You’ll own the services and databases that coordinate ingestion, processing and publication of physical results. That means knowing what should run, what actually ran, which inputs and outputs belong together, and how to recover when those records disagree.
+
+The work combines backend software engineering, transactional databases and data infrastructure. You’ll partner with Data Engineering and process owners to make production data dependable for manufacturing, analysis and AI.
+
+AI fluency is central: use agents throughout development while owning the decisions, code and results you accept.
 
 What You’ll Do
 
-• Define component responsibilities, state ownership, and interfaces; remove unnecessary coupling and abstractions.
+• Build Python and Go services that submit, schedule, monitor, retry and cancel pipeline runs, with explicit dependencies and resource limits.
 
-• Build and test production software in Go and Python with data engineering and optimization experts.
+• Own the relational data models behind production and pipeline state: identities, constraints, transactions, indexes, history and safe migrations.
 
-• Evolve existing systems through safe, incremental migrations.
+• Build reusable integrations between orchestration services, message queues, storage, processing workers and downstream APIs. Preserve input, code and output versions and their connection to physical items and execution records.
 
-• Resolve integration issues with operators and engineers, including hands-on work with fab equipment.
+• Make retries, replay and backfills safe. Reconcile uncertain outcomes, prevent duplicate effects, and keep historical reprocessing from overwhelming current work.
+
+• Operate these services: diagnose database and worker failures, measure queue age and data freshness, and improve throughput and recovery.
+
+• Work with Data Engineering, operators and domain experts on requirements, ownership and acceptance criteria. Use agents throughout investigation, design, implementation.
 
 What You’ll Need
 
-• 8+ years building production software; productive in Go and Python.
+• Production software ownership: shipped and operated backend or data infrastructure services; typically 8+ years for the senior target. Explain your code, architectural decisions and operational results.
 
-• Demonstrated meaningful ownership of architectural decisions in a complex production system.
+• Python and SQL: strong production Python and hands-on SQL. Go experience is preferred; readiness to develop and operate Go services is required.
 
-• Demonstrate first-principles thinking with sound instincts for strategic tradeoffs.
+• Database experience: personally designed and evolved a production PostgreSQL or comparable transactional relational database. Demonstrate schema and constraint design, transactions and concurrency, query/index tuning, migrations and recovery from a real problem.
 
-• Closed-loop experience: Operated or evolved the system long enough to observe the consequences of those decisions, explain what worked and failed, and improve the architecture.
+• Data infrastructure software experience: built, extended or integrated reusable software that manages pipeline execution. Explain durable run state, dependencies, worker dispatch, retries and recovery, and the boundaries between orchestration, processing and storage.
 
-• Production ownership: Experience testing, operating, and safely migrating systems where correctness matters.
+• Operational judgment: debug across services, databases, queues and workers; reason about partial failure, duplicate delivery, resource limits, observability and safe deployment.
 
-• Collaboration: Translate expert knowledge and user needs into software requirements and acceptance criteria.
+• Agent ownership: provide useful context, challenge proposals, inspect code and meaningfully test accepted work.
 
-• Domain fluency: Discuss data models, transactions, and durable history with data engineers; objectives, constraints, inputs, and outputs with optimization experts.
+• Ability to turn user needs and expert knowledge into requirements; willingness to work directly with operators and fab equipment. Manufacturing or hardware experience is helpful.
 
-• Experience with Hardware: Demonstrated interaction with equipment. Have had to understand and troubleshoot physical workflows.
-
-• Has willingness to work directly with fab equipment.
-
-• BS in CS or related field
+• BS in CS or a related field.
 
 The compensation for this position also includes equity and benefits.
 
