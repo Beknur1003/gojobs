@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ru" data-base="/gojobs">
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="/gojobs/assets/style.css">
+<link rel="icon" href="/gojobs/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Go Jobs" href="/gojobs/feed.xml">
+
+
+<title>Platform Engineer — Cogna | Go Jobs</title>
+<meta name="description" content="Platform Engineer · Cogna. Physical industries like energy, utilities, and infrastructure underpin our economy and daily lives. Yet many of the organizations responsible for them are constrained by fragmented processes, fragile legacy systems, and decades-old ways…">
+<link rel="canonical" href="https://beknur1003.github.io/gojobs/jobs/platform-engineer-cecb9a/">
+<meta property="og:title" content="Platform Engineer — Cogna">
+<meta property="og:description" content="Platform Engineer · Cogna. Physical industries like energy, utilities, and infrastructure underpin our economy and daily lives. Yet many of the organizations responsible for them are constrained by fragmented processes, fragile legacy systems, and decades-old ways…">
+<meta property="og:url" content="https://beknur1003.github.io/gojobs/jobs/platform-engineer-cecb9a/">
+<meta property="og:type" content="article">
+
+
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/gojobs/" aria-label="Go Jobs, на главную">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.5 12.5h5.5M10 9.5h6.5M9 15.5h5" stroke="var(--bg)" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-name">Go Jobs</span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="/gojobs/">Вакансии</a>
+      <a href="/gojobs/about/">О проекте</a>
+      <a href="/gojobs/feed.xml" class="nav-rss" title="RSS со свежими вакансиями">RSS</a>
+    </nav>
+  </div>
+</header>
+
+
+<main class="wrap job">
+  <a class="back" href="/gojobs/">← Все вакансии</a>
+
+  
+  
+
+  <header class="job-head">
+    <h1>Platform Engineer</h1>
+    <p class="job-meta">
+      <span class="company">Cogna</span>
+      <span>London</span>
+      <span>опубликовано <time datetime="2026-12-22T15:40:22Z" data-ts="1797954022">22 декабря 2026</time></span>
+    </p>
+    <div class="chips">
+      <span class="chip chip-go">Go — основной язык</span>
+      
+      
+      
+      <span class="chip">Полная занятость</span>
+      
+      
+    </div>
+  </header>
+
+  <div class="job-layout">
+    <article class="job-body">
+      
+      <div class="chips job-stack" aria-label="Стек"><span class="chip">PostgreSQL</span><span class="chip">Kubernetes</span><span class="chip">Terraform</span><span class="chip">AWS</span><span class="chip">Azure</span><span class="chip">CI/CD</span><span class="chip">Python</span><span class="chip">TypeScript</span><span class="chip">AI/LLM</span></div>
+      
+      <div class="post">Physical industries like energy, utilities, and infrastructure underpin our economy and daily lives. Yet many of the organizations responsible for them are constrained by fragmented processes, fragile legacy systems, and decades-old ways of working.
+
+These organizations must manage aging assets, deliver major infrastructure programs, meet tighter standards, and keep essential services running. Cogna helps them solve the operational problems that slow this work down. Our AI platform captures the context behind complex workflows and turns it into AI-native applications that help teams work faster, more accurately, and more reliably.
+
+Since our launch in May 2023, we&#39;ve seen very strong customer traction and revenue growth. We&#39;re backed by leading VCs, including Notion Capital and Hoxton Ventures, and we&#39;re building a world-class team to take on one of the most important challenges of our time. We&#39;re a team of around 80 today, on a path to Series B and scaling towards 150.
+
+Making an impact at this scale takes people who are curious, adaptable, and motivated by purpose. If our mission resonates with you, we encourage you to apply, even if your experience doesn&#39;t match every requirement. We are committed to building a diverse team that reflects the industries and societies we serve.
+
+The Role
+
+Cogna is building an AI software factory. Agents write and test the applications our customers run their operations on, and our engineers review and ship them. The core platform team looks after everything underneath: the sandboxes agents run in, the clusters customer apps run on, the route a change takes to production, and the security and identity model that keeps customer data safe. There are about five of us, serving the product and app delivery teams, so the work you take on will be yours.
+
+You’ll design and build that foundation, run it once it’s live, and help the teams who depend on it when it gets in their way. Day to day that means Go for our own services and tooling, Terraform and Kubernetes config for the infrastructure underneath, and design docs for the bigger calls. We care most that you have built and operated systems other people rely on.
+
+We don’t expect you to tick every box. We hire on fundamentals, experience and how you work, and we’re open on level. If this sounds like you, apply and tell us why.
+
+The stack
+
+We write Go for platform services and TypeScript for customer applications, with some Python. Infrastructure is Kubernetes, Terraform, and Flux, with Envoy Gateway + Cloudflare in front of our HTTP traffic and Ory for identity. Temporal runs our durable workflows and Dagster runs our data pipelines. Most of our data lives in PostgreSQL. We also observe and monitor with Datadog, enforce policy with Kyverno, and run a Bazel monorepo.
+
+We run in Azure today, and we’re building out an AWS footprint and moving the platform onto it. You’ll help decide how that move is done.
+
+What the team is building
+
+•
+Agent infrastructure. Coding agents run in sandboxes built on upstream open-source tooling that we contribute back to. Sandboxes need to start quickly, stay isolated from other customers’ data, and reach only the services the task needs. You’ll work on that and on the design of the agent platform itself, with the aim that engineers never have to think about sandboxes.
+
+•
+Hosting customer apps in the UK and US. Every customer’s apps run isolated from everyone else’s, on our own Kubernetes clusters in two territories, with policy enforced on every cluster. A Go service catalogue is growing into the internal developer platform that tracks every app and environment, with APIs and golden paths so a new customer app reaches production in minutes. Our customers work in critical industries and trust us with their operations, so the platform has to be dependable first and clever second.
+
+•
+Delivery. Infrastructure changes go through a reviewed pipeline, and on top of that we are building a progressive delivery system. Today a person decides how far a change rolls out. We want the platform to decide that, promote changes through environments, test and monitor them, and pull a change back when something looks wrong, so a merged change reaches production without anyone waiting on us.
+
+•
+Security and identity. Security is the team’s first priority, and you will have a real say in how it is built, across workload identity, credentials, single sign-on, and the hardening of GitHub and CI. That covers who and what can reach what, how credentials are handled, and how we protect customer data when most of the code is written by agents.
+
+What you will do
+
+•
+Design and build platform services in Go and TypeScript: sandbox controllers, delivery workflows, auth components, and the internal tools the rest of engineering depends on
+
+•
+Run the infrastructure underneath them as code, across both territories
+
+•
+Set the security model for agent-written code that runs next to customer data: least privilege, network policy, credentials, and threat modeling
+
+•
+Agree reliability targets (SLOs) with the teams that own each service, and build alerting that pages only when someone needs to act, because 3am is a poor time to find out an alert was noise
+
+•
+Take part in the on-call rotation and lead the root cause analysis when something breaks
+
+•
+Make architecture decisions with the team, write them down in design docs, and live with the consequences
+
+•
+Work with the agent platform and product engineering teams so the platform solves the problems they have
+
+Who we are looking for
+We are looking for software engineers who like infrastructure. You can write a production service, and you can explain what happens between a connect() call and a packet reaching the wire.
+
+•
+You write production code in Go, TypeScript, or a comparable language, and have shipped software and systems that other people depend on
+
+•
+You have solid computer science fundamentals: data structures, concurrency, memory, and how a process talks to the operating system
+
+•
+You understand networking well enough to debug it: TCP, DNS, NAT, TLS, and how a load balancer works in depth
+
+•
+You can reason about distributed systems under failure and design abstractions that survive it
+
+•
+You have run PostgreSQL in production and understand performance and schema evolution
+
+•
+You treat security as a design property: least privilege, credentials, and threat models
+
+•
+You use AI coding tools daily and have opinions about where they help and where they do not
+
+•
+You like owning a problem end to end, including deciding what the problem is
+
+Find more English Speaking Jobs in United Kingdom on Arbeitnow</div>
+      <p class="caution">Вакансия собрана автоматически из открытого источника. Перед тем как отправлять документы, проверьте компанию. Никогда не платите за трудоустройство и не устанавливайте программы по просьбе «рекрутера».</p>
+    </article>
+
+    <aside class="job-side">
+      
+
+      <section class="side-box apply">
+        <h2 class="side-title">Как откликнуться</h2>
+        
+        
+        
+        <a class="btn" href="https://www.arbeitnow.co.uk/jobs/companies/cogna/platform-engineer-london-236617" target="_blank" rel="noopener">
+          <span class="btn-label">Откликнуться на сайте</span><span class="btn-value">arbeitnow.co.uk ↗</span>
+        </a>
+        
+        
+        
+      </section>
+
+      <section class="side-box">
+        <h2 class="side-title">Источник</h2>
+        <ul class="sources">
+          
+          <li><a href="https://www.arbeitnow.co.uk/jobs/companies/cogna/platform-engineer-london-236617" target="_blank">Arbeitnow ↗</a><span class="muted"> · <time data-ts="1797954022">22 декабря 2026</time></span></li>
+          
+        </ul>
+      </section>
+    </aside>
+  </div>
+  
+</main>
+
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p>Бесплатно и без регистрации. Вакансии собраны из открытых источников; у каждой есть ссылка на оригинал.</p>
+    <p>
+      
+      <a href="/gojobs/about/">Источники и статус</a> ·
+      <a href="https://github.com/Beknur1003/gojobs">Код на GitHub</a> ·
+      <a href="https://github.com/Beknur1003/gojobs/issues/new?title=Добавить+источник">Предложить канал</a>
+    </p>
+  </div>
+</footer>
+
+<script src="/gojobs/assets/app.js" defer></script>
+</body>
+</html>
