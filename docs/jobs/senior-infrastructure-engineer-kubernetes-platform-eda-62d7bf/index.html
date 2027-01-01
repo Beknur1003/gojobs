@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ru" data-base="/gojobs">
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="/gojobs/assets/style.css">
+<link rel="icon" href="/gojobs/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Go Jobs" href="/gojobs/feed.xml">
+
+
+<title>Senior Infrastructure Engineer, Kubernetes Platform – EDA — NVIDIA | Go Jobs</title>
+<meta name="description" content="Senior Infrastructure Engineer, Kubernetes Platform – EDA · NVIDIA · $187 500 – $364 000/год · Удалёнка. Headquarters: US, CA, Remote NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It&#39;s a unique legacy of innovation fueled by great technology—and outstanding people. The GPU, our…">
+<link rel="canonical" href="https://beknur1003.github.io/gojobs/jobs/senior-infrastructure-engineer-kubernetes-platform-eda-62d7bf/">
+<meta property="og:title" content="Senior Infrastructure Engineer, Kubernetes Platform – EDA — NVIDIA">
+<meta property="og:description" content="Senior Infrastructure Engineer, Kubernetes Platform – EDA · NVIDIA · $187 500 – $364 000/год · Удалёнка. Headquarters: US, CA, Remote NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It&#39;s a unique legacy of innovation fueled by great technology—and outstanding people. The GPU, our…">
+<meta property="og:url" content="https://beknur1003.github.io/gojobs/jobs/senior-infrastructure-engineer-kubernetes-platform-eda-62d7bf/">
+<meta property="og:type" content="article">
+
+
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/gojobs/" aria-label="Go Jobs, на главную">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.5 12.5h5.5M10 9.5h6.5M9 15.5h5" stroke="var(--bg)" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-name">Go Jobs</span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="/gojobs/">Вакансии</a>
+      <a href="/gojobs/about/">О проекте</a>
+      <a href="/gojobs/feed.xml" class="nav-rss" title="RSS со свежими вакансиями">RSS</a>
+    </nav>
+  </div>
+</header>
+
+
+<main class="wrap job">
+  <a class="back" href="/gojobs/">← Все вакансии</a>
+
+  
+  
+
+  <header class="job-head">
+    <h1>Senior Infrastructure Engineer, Kubernetes Platform – EDA</h1>
+    <p class="job-meta">
+      <span class="company">NVIDIA</span>
+      <span>USA Only</span>
+      <span>опубликовано <time datetime="2026-12-31T15:00:04Z" data-ts="1798729204">31 декабря 2026</time></span>
+    </p>
+    <div class="chips">
+      
+      
+      <span class="chip chip-format">Удалёнка</span>
+      <span class="chip chip-grade">Senior</span>
+      <span class="chip">Полная занятость</span>
+      
+      
+    </div>
+  </header>
+
+  <div class="job-layout">
+    <article class="job-body">
+      
+      <div class="chips job-stack" aria-label="Стек"><span class="chip">Kubernetes</span><span class="chip">Terraform</span><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">OpenTelemetry</span><span class="chip">Linux</span><span class="chip">CI/CD</span><span class="chip">Python</span><span class="chip">AI/LLM</span></div>
+      
+      <div class="post">Headquarters: US, CA, Remote
+
+NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It&#39;s a unique legacy of innovation fueled by great technology—and outstanding people. The GPU, our invention, serves as the visual cortex of modern computers and sits at the heart of our products and services. Every one of those GPUs starts life inside our silicon design environment, and that environment runs on the platform this team builds.
+
+We&#39;re looking for a Senior Infrastructure Engineer to own and scale the infrastructure under the Kubernetes platform that runs NVIDIA&#39;s chip design (EDA) workloads. This is not a generic container-platform role. You&#39;ll run Kubernetes at the edges of what it was developed for: enormous stateful jobs, license-constrained EDA tooling, latency-sensitive access to high-performance shared storage, and tenants whose tapeout schedules do not move. The clusters you run sit alongside some of the largest EDA compute farms in the industry, across multiple on-prem datacenters and public clouds. You&#39;ll be an individual contributor on the platform Infrastructure team, next to the Software Engineers who build the platform software, with ownership of the machines, clusters, storage, and network underneath it, and the pager for that layer. When these clusters degrade, chip schedules feel it, which is exactly what makes the reliability work exciting.
+
+What you&#39;ll be doing:
+
+• Own Kubernetes clusters end to end: plan, deliver, upgrade, run day-2 operations, and decommission, across on-prem datacenters and managed cloud Kubernetes (e.g. EKS, GKE).
+
+• Own the machine lifecycle under the clusters: bare-metal and GPU node provisioning, imaging, configuration, and capacity growth, so that rebuilding a node is routine. Note: Physical hardware (racking, firmware, and vendor management) is handled by other teams; this role starts at provisioned machines.
+
+• Define and run the multi-cluster lifecycle strategy: version skew policy, patch cadence, node image pipelines, controlled rollouts, and safe upgrades for clusters that can&#39;t simply be drained on demand. Treat on-prem and cloud Kubernetes as one platform with consistent APIs, policy, and observability, not two disconnected worlds.
+
+• Own the cluster and node-level storage, network, and multi-tenancy layers that jobs depend on (CSI, CNI, RBAC, quotas), including their code and configuration. Work directly with the IT networking, storage, and identity management teams on the underlying infrastructure that supports them.
+
+• Build and deploy all production configuration as code, following GitOps practices, with tools such as Argo CD, Ansible, and Terraform. A manual cluster change should be an anomaly worth investigating. Design for failure: explicit fault domains, blast-radius containment between clusters and tenants, progressive delivery, and disciplined change control.
+
+• Build observability for your layer (metrics, logs, events) with alerts that have owners and runbooks, and automate the recurring fixes to reduce toil. Be on call for the infrastructure layer. Lead incident response, drive root cause analysis, and publish RCAs that actually change the system.
+
+• Work with the platform&#39;s Software Engineers across the layer boundary, and join design reviews for changes that touch critical paths.
+
+• Partner with EDA engineering, storage, network, security, and data center operations to forecast, design, and land on-prem and cloud deployments, and to harden the platform so secure configuration is the default. Write production code and automation, and mentor teammates. Be comfortable owning a workstream that has multiple dependent components and be able to seek alignment, help make key decisions and deliver the best outcome.
+
+What we need to see:
+
+• Bachelor&#39;s degree in Computer Science or a related technical field (or equivalent experience) with 8+ years building and supporting critical production services. 5+ years of coding/scripting for automation and operations at scale in at least two languages such as Go, Python, Perl, or Ruby. You&#39;ll be expected to pass a coding interview.
+
+• Deep, hands-on Kubernetes operations and security experience, at CKA/CKS level or beyond: you&#39;ve run it, not just consumed it. Comfortable debugging etcd, kubelet, CNI, CSI, scheduler behavior, API server load, container runtime, and control-plane degradation under real production pressure. Current CKA/CKS certification is strongly preferred.
+
+• Production experience operating self-managed Kubernetes on-premises, ideally across multiple datacenters: cluster bring-up, bare-metal and GPU node lifecycle, and the failure modes that only show up when you own the whole stack. Experience with CSP-managed Kubernetes (upgrade model, networking and IAM integration, node group lifecycle) is a strong complement.
+
+• Proven on-call experience for systems you own, including leading incidents and postmortems.Strong command of CI/CD and Infrastructure-as-Code (Terraform, Ansible, Helm, Kustomize, Argo CD/Flux or equivalents).
+
+• Strong Linux depth, at the system level and not only the console.
+
+• Proficiency with monitoring, metrics, and log tooling (Prometheus, Grafana, OpenTelemetry, Loki/ELK, containerd, etc.).
+
+• Track record mentoring engineers and influencing technical direction through design reviews, architecture documents, and partnership with teammates and leadership.
+
+• Creative problem solver with excellent debugging instincts and strong written communication.
+
+Ways to stand out from the crowd:
+
+• RHCSA, RHCE, or other CNCF and Red Hat certifications. Bare-metal Kubernetes provisioning: Cluster API, Ironic, kickstart/ISO-based installs.
+
+• Working knowledge of the hardware under the cluster: server and disk fault diagnosis, direct-attached and managed storage (e.g. NetApp), and datacenter networking (VLANs, BGP, MTU, bonding), enough to isolate a problem and work it with the teams that own it.
+
+• Production experience with Kubernetes-native storage such as Portworx, Rook-Ceph/ODF, or Longhorn: upgrades, failure recovery, capacity, and performance.
+
+• Go, and Kubernetes controllers, operators, admission webhooks, scheduler plugins, or device/CSI plugins that ran in production. Familiarity with EDA/silicon-design workflows, license management, or other license-constrained compute environments.
+
+• Experience running stateful, storage-heavy, or GPU-accelerated workloads on Kubernetes at scale. Using AI tools to remove operational toil, and a view on embracing them across a team. Published technical write-ups or talks on reliability, observability, or large-scale Kubernetes/HPC problems; maintainer responsibilities for a production open source component.
+
+NVIDIA is leading the way in groundbreaking developments in Artificial Intelligence, High-Performance Computing, and Visualization. Our invention serves as the visual cortex of modern computers and is at the heart of our products and services. Our work opens up new universes to explore, enables outstanding creativity and discovery, and powers what were once science fiction inventions from artificial intelligence to autonomous cars. NVIDIA is seeking outstanding individuals like you to help us drive the next wave of artificial intelligence.
+
+We have some of the most forward-thinking and hardworking people on the planet working for us. If you&#39;re creative, passionate and self-motivated, we want to hear from you!
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:
+187,500 USD – 364,000 USD for Level 4; and 232,500 USD – 442,000 USD for Level 5.
+
+You will also be eligible for equity and benefits.
+
+Applications for this job will be accepted at least until January 3, 2027.
+
+This posting is for an existing vacancy.
+
+NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.
+
+To apply: <a href="https://weworkremotely.com/remote-jobs/nvidia-senior-infrastructure-engineer-kubernetes-platform-eda?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs" target="_blank" rel="noopener">weworkremotely.com/remote-jobs/nvidia-senior-infrastructu…</a></div>
+      <p class="caution">Вакансия собрана автоматически из открытого источника. Перед тем как отправлять документы, проверьте компанию. Никогда не платите за трудоустройство и не устанавливайте программы по просьбе «рекрутера».</p>
+    </article>
+
+    <aside class="job-side">
+      
+      <section class="side-box">
+        <h2 class="side-title">Зарплата</h2>
+        <p class="salary-big">$187 500 – $364 000/год</p>
+        <p class="muted">≈ $15 600 – 30 300 в месяц, по фиксированному курсу</p>
+      </section>
+      
+
+      <section class="side-box apply">
+        <h2 class="side-title">Как откликнуться</h2>
+        
+        
+        
+        <a class="btn" href="https://weworkremotely.com/remote-jobs/nvidia-senior-infrastructure-engineer-kubernetes-platform-eda?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs" target="_blank" rel="noopener">
+          <span class="btn-label">Откликнуться на сайте</span><span class="btn-value">weworkremotely.com ↗</span>
+        </a>
+        
+        
+        
+      </section>
+
+      <section class="side-box">
+        <h2 class="side-title">Источник</h2>
+        <ul class="sources">
+          
+          <li><a href="https://weworkremotely.com/remote-jobs/nvidia-senior-infrastructure-engineer-kubernetes-platform-eda?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs" target="_blank">We Work Remotely ↗</a><span class="muted"> · <time data-ts="1798729204">31 декабря 2026</time></span></li>
+          
+        </ul>
+      </section>
+    </aside>
+  </div>
+  
+</main>
+
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p>Бесплатно и без регистрации. Вакансии собраны из открытых источников; у каждой есть ссылка на оригинал.</p>
+    <p>
+      
+      <a href="/gojobs/about/">Источники и статус</a> ·
+      <a href="https://github.com/Beknur1003/gojobs">Код на GitHub</a> ·
+      <a href="https://github.com/Beknur1003/gojobs/issues/new?title=Добавить+источник">Предложить канал</a>
+    </p>
+  </div>
+</footer>
+
+<script src="/gojobs/assets/app.js" defer></script>
+</body>
+</html>
